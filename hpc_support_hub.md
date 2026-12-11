@@ -69,6 +69,14 @@ We aim to leave the session with:
 - Ilya Zhukov, Jülich Supercomputing Centre
 - Helena Vela Beltran, Do IT Now (Spain)
 
+
+### [Click here for the lightning topics slides.](https://hpc-support-hub.github.io/data/sc26/SC26_BoF_HPC_User_Support_in_the_AI_and_Exascale_Era.pdf)
+
+### [Click here for the results of the initial poll.](https://hpc-support-hub.github.io/data/sc26/SC26_BoF_menti_results.pdf)
+
+### [Click here for the report back notes.](https://hpc-support-hub.github.io/data/sc26/SC26_BoF_Report_Back_Notes.pdf)
+
+
 ## Past events
 You can find information about similar events in the past below
 ### [ISC26](https://hpc-support-hub.github.io/archive/isc26/index.html)
