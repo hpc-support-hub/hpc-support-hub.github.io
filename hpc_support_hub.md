@@ -68,6 +68,7 @@ We aim to leave the session with:
 - Thomas Breuer, Jülich Supercomputing Centre
 - Ilya Zhukov, Jülich Supercomputing Centre
 - Helena Vela Beltran, Do IT Now (Spain)
+- Lipi Gupta, Lawrence Berkeley National Laboratory (LBNL) 
 
 
 ### [Click here for the lightning topics slides.](https://hpc-support-hub.github.io/data/sc26/SC26_BoF_HPC_User_Support_in_the_AI_and_Exascale_Era.pdf)
